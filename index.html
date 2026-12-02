@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO & link previews (LinkedIn, Slack, etc.) ===== -->
+  <title>Nick Momeyer | Data Analytics Portfolio</title>
+  <meta name="description" content="Nick Momeyer, MIS senior at Penn State Behrend (May 2027), seeking data analytics internships. Projects in R, Python, SQL, Tableau and Power BI, including an NBA player value vs. salary model.">
+  <meta name="author" content="Nick Momeyer">
+  <link rel="canonical" href="https://nickmomeyer.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nickmomeyer.github.io/">
+  <meta property="og:title" content="Nick Momeyer | Data Analytics Portfolio">
+  <meta property="og:description" content="MIS senior at Penn State Behrend seeking data analytics internships. Projects in R, Python, SQL, Tableau and Power BI.">
+  <meta property="og:image" content="https://nickmomeyer.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nick Momeyer, Data Analytics Portfolio, with a screenshot of his NBA value vs. salary dashboard">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0b1430">
+
+  <!-- Set the colour theme before the page draws, so it never flashes the wrong one -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header / navigation ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Nick Momeyer</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <!-- sun (shown in light mode) -->
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <!-- moon (shown in dark mode) -->
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Intro ===== -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <img class="headshot" src="assets/img/headshot.jpg" alt="Headshot of Nick Momeyer" width="200" height="200">
+        <div>
+          <p class="eyebrow">Data analytics · MIS @ Penn State Behrend</p>
+          <h1>Nick Momeyer</h1>
+          <p class="pitch">I turn messy data into validated pipelines, models and dashboards. Looking for a data analytics internship.</p>
+          <p class="hero-meta">B.S. Management Information Systems, May 2027 · Planning to pursue a master's in data science</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="assets/Nick-Momeyer-Resume.pdf" download>Download resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured project ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured project</h2>
+
+        <article class="featured card">
+          <div class="featured-head">
+            <div>
+              <h3>NBA Player Value vs. Salary Model</h3>
+              <p class="tags"><span>R</span><span>tidyverse</span><span>tidymodels</span><span>Shiny</span><span>Git</span></p>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/nickmomeyer/nba-salary-value" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+
+          <ul class="kpis">
+            <li class="kpi kpi-blue"><span class="kpi-value">2,867</span><span class="kpi-label">player-seasons analyzed, 2021-22 to 2025-26</span></li>
+            <li class="kpi kpi-orange"><span class="kpi-value">98%</span><span class="kpi-label">match rate joining stats and salary sources</span></li>
+            <li class="kpi kpi-blue"><span class="kpi-value">77%</span><span class="kpi-label">of pay variation explained on held-out players</span></li>
+            <li class="kpi kpi-orange"><span class="kpi-value">≈ $8.8M</span><span class="kpi-label">average surplus for rookie-scale players</span></li>
+          </ul>
+
+          <div class="featured-body">
+            <div class="featured-text">
+              <p>An end-to-end R pipeline that estimates what each NBA player's production is worth and compares it to what they are paid.</p>
+              <ul class="bullets">
+                <li>Joined 2,867 player-seasons of stats and salary data from multiple sources, reaching a 98% match rate through documented matching rules and discrepancy logs.</li>
+                <li>Built in data governance: 20+ automated data quality rules, a data dictionary validated on every run, and lineage documentation tracing each source to the dashboard.</li>
+                <li>Compared linear and random forest models using player-level cross-validation. The final model explains 77% of pay variation on players held out for testing.</li>
+                <li>Found that rookie-scale players with a prior season are paid about $8.8M less than their estimated value on average.</li>
+                <li>Designed an interactive Shiny dashboard with leaderboards, player lookup and team views, using Claude Code as an AI coding agent while directing the design and validation decisions myself.</li>
+              </ul>
+            </div>
+
+            <!-- Screenshots: click to enlarge. The overview swaps to match light/dark mode. -->
+            <div class="gallery">
+              <button class="shot shot-main" type="button" data-full>
+                <img class="only-light" src="assets/img/nba-overview-light.png" alt="Dashboard overview: KPI cards and a scatter plot of estimated value vs. actual salary" loading="lazy" width="1300" height="965">
+                <img class="only-dark" src="assets/img/nba-overview-dark.png" alt="Dashboard overview in dark mode: KPI cards and a scatter plot of estimated value vs. actual salary" loading="lazy" width="1300" height="965">
+              </button>
+              <button class="shot" type="button" data-full>
+                <img src="assets/img/nba-findings.png" alt="Chart: experienced rookie-scale players stand out most, with average estimate minus salary by contract type and age group" loading="lazy" width="1200" height="675">
+              </button>
+              <button class="shot" type="button" data-full>
+                <img src="assets/img/nba-teams.png" alt="Dashboard team view: estimated value minus salary by team" loading="lazy" width="1300" height="965">
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== Other projects (school work) ===== -->
+        <h2 class="section-title section-title-sub">Other projects</h2>
+        <!--
+          HOW TO ADD A PROJECT: copy one of the <article class="project card"> blocks below.
+          - "project-wide" makes a card span the full width.
+          - For a Tableau Public dashboard, copy the Eco Clothing card. The embed link is
+            https://public.tableau.com/views/WORKBOOK/SHEET?:showVizHome=no&:embed=true
+            and the image inside .embed is what shows if the dashboard can't load.
+          - Any <button class="shot" data-full> opens its image full size when clicked.
+        -->
+        <div class="project-grid">
+
+          <!-- Project 1: Eco Clothing (Tableau, embedded live) -->
+          <article class="project card project-wide">
+            <div class="embed embed-tableau">
+              <img class="embed-fallback" src="assets/img/ecc-dashboard.png" alt="Eco Clothing Company revenue dashboard: net revenue share by product category and price tier, regional net revenue vs. company average, quarterly net revenue 2024 vs. 2025, and top product categories" loading="lazy" width="1920" height="1200">
+              <iframe src="https://public.tableau.com/views/EcoClothingCompanyRevenueDashboard/RevenueDashboard?:showVizHome=no&amp;:embed=true"
+                      title="Eco Clothing Company revenue dashboard (interactive Tableau Public embed)" loading="lazy" allowfullscreen
+                      onload="this.classList.add('is-loaded')"></iframe>
+              <!-- The live dashboard fades in over the screenshot once it loads; if it can't load, the screenshot stays. -->
+            </div>
+            <div class="project-body project-body-split">
+              <div>
+                <p class="course">MIS 445 · Fall 2026</p>
+                <h3>Eco Clothing Company: End-to-End Business Intelligence</h3>
+                <p class="tags"><span>Tableau</span><span>Power Query</span><span>SQL Server</span><span>Star Schema</span></p>
+                <p>Built a business intelligence solution for a fictional retailer, Eco Clothing Company. I cleaned five source files in Power Query (standardized formats, removed duplicate sales records, fixed data types), modeled a star schema (factSales plus customer, product, employee, promotion and date dimensions), then designed a Tableau dashboard on $12.2M of net revenue. Key findings: the South territory ran 38.8% above the regional average, Premium ($75+) products drove 61.6% of revenue, and year-over-year growth slowed from +27.3% in Q2 to +4.7% in Q4.</p>
+                <a class="text-link" href="https://public.tableau.com/app/profile/nicholas.momeyer/viz/EcoClothingCompanyRevenueDashboard/RevenueDashboard" target="_blank" rel="noopener">Open in Tableau Public →</a>
+              </div>
+              <figure class="side-figure">
+                <button class="shot" type="button" data-full>
+                  <img src="assets/img/ecc-star-schema.png" alt="Star schema: factSales linked to dimDate, dimPromotion, dimEmployee and dimProduct tables" loading="lazy" width="1201" height="532">
+                </button>
+                <figcaption>Star schema (click to enlarge)</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- Project 2: IMDb (R) -->
+          <article class="project card">
+            <button class="shot" type="button" data-full>
+              <img src="assets/img/imdb-directors.png" alt="Bar chart: average IMDb rating by director, led by Christopher Nolan at 8.46" loading="lazy" width="743" height="447">
+            </button>
+            <div class="project-body">
+              <p class="course">STAT 184: Intro to R · Fall 2025</p>
+              <h3>What Makes a Highly Rated Movie?</h3>
+              <p class="tags"><span>R</span><span>tidyverse</span><span>ggplot2</span><span>Data Wrangling</span></p>
+              <p>Explored which film attributes (director, genre, runtime, popularity) are associated with higher IMDb ratings. I joined the IMDb Top 1000 and TMDB 5000 datasets on title and release year in R, used regular expressions to turn text runtimes into numbers, wrote a custom function to group films by length, and built layered ggplot visuals. Directors like Nolan and Jackson stood out consistently, while genre and runtime showed weaker, wider-spread relationships.</p>
+              <div class="thumbs">
+                <button class="shot" type="button" data-full>
+                  <img src="assets/img/imdb-genre.png" alt="Box plots: distribution of IMDb ratings by primary genre" loading="lazy" width="719" height="440">
+                </button>
+                <button class="shot" type="button" data-full>
+                  <img src="assets/img/imdb-popularity.png" alt="Scatter plot: IMDb rating vs. TMDb vote count, sized by gross revenue and colored by genre" loading="lazy" width="702" height="436">
+                </button>
+                <button class="shot" type="button" data-full>
+                  <img src="assets/img/imdb-runtime.png" alt="Faceted scatter plots: number of votes vs. IMDb rating for long, short and standard-length movies" loading="lazy" width="713" height="430">
+                </button>
+              </div>
+              <p class="sources">Data: <a href="https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows" target="_blank" rel="noopener">IMDb Top 1000</a> by Harshit Shankhdhar · <a href="https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata" target="_blank" rel="noopener">TMDB 5000 Movie Dataset</a></p>
+              <!-- GITHUB LINK: replace REPO-NAME and remove these comment marks to show it
+              <a class="text-link" href="https://github.com/nickmomeyer/REPO-NAME" target="_blank" rel="noopener">View on GitHub →</a>
+              -->
+            </div>
+          </article>
+
+          <!-- Project 3: CineView (Power BI) -->
+          <article class="project card">
+            <button class="shot" type="button" data-full>
+              <img src="assets/img/cineview-report.png" alt="Power BI report: sales by segment and genre, total sales by month, total profit by genre, profit margin and a region filter" loading="lazy" width="1367" height="757">
+            </button>
+            <div class="project-body">
+              <p class="course">MIS 447 · Spring 2026</p>
+              <h3>CineView Theaters: Data Warehouse &amp; Power BI Semantic Model</h3>
+              <p class="tags"><span>Power BI</span><span>DAX</span><span>SQL Server</span><span>Dimensional Modeling</span></p>
+              <p>Designed and built a dimensional model for a movie theater chain. I defined the fact table grain, classified additive and non-additive measures, applied junk and degenerate dimension patterns, and designed a Type 2 slowly changing dimension to track customer loyalty tiers over time. I then loaded a SQL Server warehouse (1,000 ticket sales across 8 theaters, 2024–2025) and built a Power BI semantic model with DAX calculated columns and measures (DISTINCTCOUNT, CALCULATE, TOTALYTD, SAMEPERIODLASTYEAR) and an interactive report.</p>
+              <figure class="thumbs-figure">
+                <div class="thumbs thumbs-2">
+                  <button class="shot" type="button" data-full>
+                    <img src="assets/img/cineview-star-schema.png" alt="Star schema: FactTicketSales linked to DimDate, DimMovie, DimTheater and DimCustomer" loading="lazy" width="946" height="585">
+                  </button>
+                  <button class="shot" type="button" data-full>
+                    <img src="assets/img/silverscreen-star-schema.png" alt="SilverScreen Cinema Group star schema: ticket sales table linked to theater, movie, date and customer tables" loading="lazy" width="1113" height="598">
+                  </button>
+                </div>
+                <figcaption><strong>Right:</strong> SilverScreen Cinema Group (Mini Project 2): star schema I designed before building the CineView warehouse, including the grain, measure classification, junk and degenerate dimensions, and SCD Type 2 for loyalty tiers.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <ol class="timeline">
+          <li class="card job">
+            <div class="job-head">
+              <div>
+                <h3>Data Intern II</h3>
+                <p class="org">Erie Insurance, Commercial Products · Erie, PA</p>
+              </div>
+              <p class="dates">May 2026 – Aug 2026</p>
+            </div>
+            <ul class="bullets">
+              <li>Led data governance and project scoping on a three-intern team building a generative AI (GPT) tool that answers natural-language questions about Commercial Lines data, reducing ad hoc analyst requests.</li>
+              <li>Validated and organized data pulled from the company data lake: traced data lineage, built data dictionaries and wrote data quality rules for every dataset feeding the tool to ensure accurate AI outputs.</li>
+              <li>Cross-validated GPT answers against source data to identify and resolve discrepancies before release.</li>
+              <li>Built governance frameworks used to expand the tool to Workers' Compensation and Erie Secure Business.</li>
+              <li>Partnered with an eight-intern, cross-department cohort on an enterprise data governance GPT; led collection of business glossary data and tested responses on data owners, glossary terms and data lineage.</li>
+            </ul>
+          </li>
+
+          <li class="card job">
+            <div class="job-head">
+              <div>
+                <h3>Co-Founder &amp; Operations Lead</h3>
+                <p class="org">Purple's Window Services · Erie, PA</p>
+              </div>
+              <p class="dates">Mar 2025 – Present</p>
+            </div>
+            <ul class="bullets">
+              <li>Co-founded a residential and commercial window cleaning business that has generated $100,000+ in revenue.</li>
+              <li>Led strategy and finances and managed a team of five (3 technicians, 2 sales representatives) while interning full time.</li>
+              <li>Implemented Jobber and QuickBooks for scheduling, payroll and financials, improving operational efficiency by 25%.</li>
+              <li>Analyzed revenue and customer trend data to refine pricing, increasing repeat clients by 60%.</li>
+            </ul>
+          </li>
+
+          <li class="card job">
+            <div class="job-head">
+              <div>
+                <h3>Member, Business Analytics Team</h3>
+                <p class="org">Penn State Behrend</p>
+              </div>
+              <p class="dates">Oct 2024 – Present</p>
+            </div>
+            <ul class="bullets">
+              <li>Weekly market and strategy discussions with senior executives from Bank of America and BNY Mellon.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Skills & education ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="card skill-group">
+            <h3>Programming &amp; analysis</h3>
+            <p class="tags"><span>R (tidyverse, tidymodels, Shiny)</span><span>Python</span><span>SQL</span><span>SAS</span><span>SPSS</span></p>
+          </div>
+          <div class="card skill-group">
+            <h3>Tools</h3>
+            <p class="tags"><span>Git / GitHub</span><span>Tableau</span><span>Power BI</span><span>Informatica</span><span>Excel (advanced)</span><span>Access</span></p>
+          </div>
+          <div class="card skill-group">
+            <h3>AI tools</h3>
+            <p class="tags"><span>Claude Code</span><span>ChatGPT</span><span>Enterprise GPT development</span></p>
+          </div>
+          <div class="card skill-group">
+            <h3>Competencies</h3>
+            <p class="tags"><span>Data governance</span><span>Data validation</span><span>Data lineage</span><span>Predictive &amp; statistical modeling</span><span>Data visualization</span></p>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="card">
+            <h3>Education</h3>
+            <p><strong>The Pennsylvania State University, Behrend</strong><br>Black School of Business · Erie, PA</p>
+            <p>B.S. Management Information Systems, May 2027 · GPA 3.72 / 4.00</p>
+            <p class="muted">Relevant coursework: Intro to R, Database Management Systems, Data Warehousing, Python Programming</p>
+          </div>
+          <div class="card">
+            <h3>Certification</h3>
+            <p><strong>IBM Data Science Professional Certificate</strong> <span class="pill">In progress</span></p>
+            <p class="muted">Hands-on labs in machine learning, statistical modeling and data cleaning using real-world datasets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Resume ===== -->
+    <section id="resume" class="section section-alt">
+      <div class="container resume-band">
+        <div>
+          <h2 class="section-title">Resume</h2>
+          <p>One page, PDF.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="assets/Nick-Momeyer-Resume.pdf" download>Download resume</a>
+          <a class="btn btn-ghost" href="assets/Nick-Momeyer-Resume.pdf" target="_blank" rel="noopener">View in browser</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p>I'm looking for data analytics internships. The best way to reach me is by email.</p>
+        <ul class="contact-list">
+          <li>
+            <a class="card contact" href="mailto:ndm5380@psu.edu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
+              <span><strong>Email</strong>ndm5380@psu.edu</span>
+            </a>
+          </li>
+          <li>
+            <a class="card contact" href="https://www.linkedin.com/in/nickmomeyer/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-6M11.5 13c0-1.5 1-2.5 2.5-2.5s2.5 1 2.5 2.5v3.5"/></svg>
+              <span><strong>LinkedIn</strong>linkedin.com/in/nickmomeyer</span>
+            </a>
+          </li>
+          <li>
+            <a class="card contact" href="https://github.com/nickmomeyer" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              <span><strong>GitHub</strong>github.com/nickmomeyer</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Nick Momeyer</p>
+    </div>
+  </footer>
+
+  <!-- Enlarged screenshot viewer -->
+  <dialog class="lightbox" aria-label="Enlarged screenshot">
+    <button class="lightbox-close" type="button" aria-label="Close">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
